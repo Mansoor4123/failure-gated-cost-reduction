@@ -1,0 +1,7 @@
+tau,pods_marked_for_reduction,pct_of_population_marked,dangerous_decisions,pct_of_marked_that_failed,pct_of_total_cpu_saved,pct_savings_retained_vs_baseline,pct_dangerous_decisions_avoided
+0.5,10938,17.97,68,0.62,9.98,74.38,98.02
+0.6,11079,18.2,118,1.07,10.09,75.24,96.57
+0.7,11296,18.55,164,1.45,10.23,76.22,95.23
+0.75,11371,18.68,200,1.76,10.27,76.53,94.18
+0.8,11476,18.85,245,2.13,10.35,77.14,92.87
+0.9,11855,19.47,529,4.46,10.6,79.03,84.61

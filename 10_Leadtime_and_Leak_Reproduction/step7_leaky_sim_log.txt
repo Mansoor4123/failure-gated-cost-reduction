@@ -1,0 +1,4 @@
+leaky eligible rows: 405894 positive rate: 0.2283
+leaky A {'n_test': 60885, 'accuracy': 0.9623, 'precision': 0.8704, 'recall': 0.981, 'f1': 0.9224, 'roc_auc': 0.993, 'pos_rate': 0.2287, 'sim_base_pods': 14949, 'sim_base_dang': 3437, 'sim_ct_pods': 11388, 'sim_ct_dang': 174, 'sim_pct_avoided': np.float32(94.9374), 'sim_pct_savings_retained': np.float64(76.7849)} (57s)
+leaky B {'n_test': 55248, 'accuracy': 0.6475, 'precision': 0.3127, 'recall': 0.5832, 'f1': 0.4071, 'roc_auc': 0.6791, 'pos_rate': 0.2075, 'sim_base_pods': 11571, 'sim_base_dang': 2131, 'sim_ct_pods': 8637, 'sim_ct_dang': 1194, 'sim_pct_avoided': np.float32(43.97), 'sim_pct_savings_retained': np.float64(69.7758)} (117s)
+done leaky 117s

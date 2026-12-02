@@ -1,0 +1,11 @@
+protocol,policy,pods_marked,dangerous,pct_marked_failed,pct_cpu_saved,pct_savings_retained,dangerous_sd
+A_online,no veto (risk-blind baseline),14949,3437.0,22.99,13.42,100.0,
+A_online,random veto (mean of 1000 draws),11371,2614.9,23.0,10.21,76.07,22.6
+A_online,best single-feature heuristic (keep lowest max_cpu),11371,2259.0,19.87,10.87,81.02,
+A_online,CloudTwin (risk < 0.75),11371,200.0,1.76,10.27,76.53,
+A_online,best heuristic at CloudTwin's savings (keep highest req_cpu),5382,1628.0,30.25,10.27,76.53,
+B_coldstart,no veto (risk-blind baseline),11571,2131.0,18.42,10.57,100.0,
+B_coldstart,random veto (mean of 1000 draws),6592,1213.7,18.41,6.03,56.99,21.0
+B_coldstart,best single-feature heuristic (keep highest req_cpu),6592,719.0,10.91,9.76,92.28,
+B_coldstart,CloudTwin (risk < 0.75),6592,437.0,6.63,7.18,67.96,
+B_coldstart,best heuristic at CloudTwin's savings (keep highest req_cpu),3304,259.0,7.84,7.18,67.96,

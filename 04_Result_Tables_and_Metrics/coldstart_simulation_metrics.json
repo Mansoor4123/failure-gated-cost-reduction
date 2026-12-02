@@ -1,0 +1,37 @@
+{
+  "protocol_B_coldstart_reproduced": {
+    "accuracy": 0.7742542716478424,
+    "precision": 0.4688542825361513,
+    "recall": 0.6618108862526169,
+    "f1": 0.5488678289806843,
+    "roc_auc": 0.7789031288088234
+  },
+  "confusion": [
+    [
+      35189,
+      8595
+    ],
+    [
+      3877,
+      7587
+    ]
+  ],
+  "baseline": {
+    "policy": "Baseline optimiser (usage-only, risk-blind)",
+    "pods_marked_for_reduction": 11571,
+    "pct_of_population_marked": 20.94,
+    "dangerous_decisions": 2131,
+    "pct_of_marked_that_failed": 18.42,
+    "cpu_savings_units": 94.3922,
+    "pct_of_total_cpu_saved": 10.57
+  },
+  "cloudtwin_tau075": {
+    "policy": "CloudTwin optimiser, cold-start risk (usage + risk < 0.75)",
+    "pods_marked_for_reduction": 6592,
+    "pct_of_population_marked": 11.93,
+    "dangerous_decisions": 437,
+    "pct_of_marked_that_failed": 6.63,
+    "cpu_savings_units": 64.1479,
+    "pct_of_total_cpu_saved": 7.18
+  }
+}

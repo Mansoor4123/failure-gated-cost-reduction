@@ -1,0 +1,3 @@
+policy,pods_marked_for_reduction,pct_of_population_marked,dangerous_decisions,pct_of_marked_that_failed,cpu_savings_units,pct_of_total_cpu_saved,dangerous_decisions_avoided_vs_baseline,pct_dangerous_decisions_avoided,pct_savings_retained_vs_baseline
+"Baseline optimiser (usage-only, risk-blind)",11571,20.94,2131,18.42,94.3922,10.57,0,0.0,100.0
+"CloudTwin optimiser, cold-start risk (usage + risk < 0.75)",6592,11.93,437,6.63,64.1479,7.18,1694,79.49,67.96

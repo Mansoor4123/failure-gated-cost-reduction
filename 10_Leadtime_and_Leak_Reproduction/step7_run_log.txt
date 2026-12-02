@@ -1,0 +1,22 @@
+orig eligible rows: 405894 positive rate: 0.2283
+orig A {'n_test': 60885, 'accuracy': 0.9565, 'precision': 0.8517, 'recall': 0.9807, 'f1': 0.9117, 'roc_auc': 0.9921, 'pos_rate': 0.2287} (59s)
+orig B {'n_test': 55248, 'accuracy': 0.7743, 'precision': 0.4689, 'recall': 0.6618, 'f1': 0.5489, 'roc_auc': 0.7789, 'pos_rate': 0.2075} (120s)
+done orig 120s
+leaky eligible rows: 405894 positive rate: 0.2283
+leaky A {'n_test': 60885, 'accuracy': 0.9623, 'precision': 0.8704, 'recall': 0.981, 'f1': 0.9224, 'roc_auc': 0.993, 'pos_rate': 0.2287} (59s)
+leaky B {'n_test': 55248, 'accuracy': 0.6475, 'precision': 0.3127, 'recall': 0.5832, 'f1': 0.4071, 'roc_auc': 0.6791, 'pos_rate': 0.2075} (126s)
+done leaky 126s
+leadtime eligible rows: 310196 positive rate: 0.0772
+A {'n_test': 46530, 'accuracy': 0.8462, 'precision': 0.3284, 'recall': 0.9404, 'f1': 0.4868, 'roc_auc': 0.9471, 'pos_rate': 0.0776, 'protocol': 'A', 'seed': 42} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 11313, 'base_dang': 941, 'base_sav_pct': np.float64(13.137378109971426), 'ct_pods': 9801, 'ct_dang': 220, 'ct_ret': np.float64(87.77609325288527), 'h_pods': 5707, 'h_dang': 519, 'h_ret': np.float64(87.77903479926454), 'rand_dang': 815.1790161132812, 'rand_sd': 10.653026580810547, 'protocol': 'A', 'seed': 42} (50s)
+B 42 {'n_test': 43312, 'accuracy': 0.832, 'precision': 0.2599, 'recall': 0.8391, 'f1': 0.3968, 'roc_auc': 0.8748, 'pos_rate': 0.0659, 'protocol': 'B', 'seed': 42} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 9333, 'base_dang': 1275, 'base_sav_pct': np.float64(11.431511783545583), 'ct_pods': 7224, 'ct_dang': 529, 'ct_ret': np.float64(83.04555370680082), 'h_pods': 4268, 'h_dang': 348, 'h_ret': np.float64(83.04687766295415), 'rand_dang': 987.051025390625, 'rand_sd': 13.447766304016113, 'protocol': 'B', 'seed': 42} (103s)
+B 1 {'n_test': 42341, 'accuracy': 0.4928, 'precision': 0.0773, 'recall': 0.7619, 'f1': 0.1404, 'roc_auc': 0.7281, 'pos_rate': 0.0544, 'protocol': 'B', 'seed': 1} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 10444, 'base_dang': 59, 'base_sav_pct': np.float64(12.26767323457357), 'ct_pods': 2519, 'ct_dang': 27, 'ct_ret': np.float64(40.84744273065499), 'h_pods': 1856, 'h_dang': 25, 'h_ret': np.float64(40.855861286900186), 'rand_dang': 14.152000427246094, 'rand_sd': 3.229379892349243, 'protocol': 'B', 'seed': 1} (153s)
+B 7 {'n_test': 32937, 'accuracy': 0.6774, 'precision': 0.182, 'recall': 0.7726, 'f1': 0.2945, 'roc_auc': 0.7936, 'pos_rate': 0.0872, 'protocol': 'B', 'seed': 7} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 8220, 'base_dang': 1137, 'base_sav_pct': np.float64(18.749752858478754), 'ct_pods': 6107, 'ct_dang': 567, 'ct_ret': np.float64(79.14492942890995), 'h_pods': 4341, 'h_dang': 680, 'h_ret': np.float64(79.14540010005386), 'rand_dang': 844.677978515625, 'rand_sd': 13.351641654968262, 'protocol': 'B', 'seed': 7} (196s)
+B 123 {'n_test': 37300, 'accuracy': 0.6629, 'precision': 0.1706, 'recall': 0.5759, 'f1': 0.2632, 'roc_auc': 0.7097, 'pos_rate': 0.1046, 'protocol': 'B', 'seed': 123} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 9223, 'base_dang': 1751, 'base_sav_pct': np.float64(9.83935609482504), 'ct_pods': 8417, 'ct_dang': 1274, 'ct_ret': np.float64(82.48771217086615), 'h_pods': 2085, 'h_dang': 513, 'h_ret': np.float64(82.497318397793), 'rand_dang': 1598.2220458984375, 'rand_sd': 10.386371612548828, 'protocol': 'B', 'seed': 123} (242s)
+B 2024 {'n_test': 35070, 'accuracy': 0.6288, 'precision': 0.2256, 'recall': 0.9169, 'f1': 0.3621, 'roc_auc': 0.8076, 'pos_rate': 0.1149, 'protocol': 'B', 'seed': 2024} 
+  sim {'heur': 'highest req_cpu', 'n_cand': 8388, 'base_dang': 1019, 'base_sav_pct': np.float64(20.33186459245839), 'ct_pods': 7064, 'ct_dang': 450, 'ct_ret': np.float64(87.95002742367136), 'h_pods': 5378, 'h_dang': 547, 'h_ret': np.float64(87.95536649925408), 'rand_dang': 858.4450073242188, 'rand_sd': 10.827509880065918, 'protocol': 'B', 'seed': 2024} (293s)
+done leadtime 293s

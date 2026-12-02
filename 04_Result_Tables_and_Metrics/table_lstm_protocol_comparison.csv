@@ -1,0 +1,4 @@
+protocol,accuracy,precision,recall,f1,roc_auc
+A_online_random_split,0.9565,0.8517,0.9807,0.9117,0.9921
+B_coldstart_job_split,0.7743,0.4689,0.6618,0.5489,0.7789
+BasePaper_Gao2019_reported,0.93,,,0.92,
